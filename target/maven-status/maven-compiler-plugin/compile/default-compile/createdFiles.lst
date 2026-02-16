@@ -1,0 +1,7 @@
+com\ecommerce\association\algorithms\FPGrowth$FPNode.class
+com\ecommerce\association\db\MongoDBConnection.class
+com\ecommerce\association\MainApp.class
+com\ecommerce\association\algorithms\FPGrowth.class
+com\ecommerce\association\models\Transaction.class
+com\ecommerce\association\algorithms\Apriori.class
+com\ecommerce\association\services\RuleMiningService.class
